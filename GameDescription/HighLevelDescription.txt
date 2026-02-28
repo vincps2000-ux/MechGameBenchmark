@@ -1,0 +1,22 @@
+This is a MechDesign Game. It will work like a Rouguelike.
+This will be the Gameplay Loop:
+
+In the management5 phase, Upgrades, Research and Buildings are build.
+A Contract for a Mech Design from a Company/Nation is selected:
+
+In a manor like the Xcom/Resident evil inventory system, in the Structure Assembly Phase:
+Mech Components like Legs/Cores, Torsos, Arms, etc. are placed on the Grid.
+Each Component has a cost and a weight.
+
+In the Module Phase:
+The squares in the previously added components can be used to add Modules,
+like weapons(pistol, plasma sword, ect) or Armor, or Reactors, etc..
+
+in the Deployment Phase, the mech will be subjected to diffrent Challenges (simple dice throws),
+based on the choosen Contract. A Artic Mech Scout Contract will have Vision and Artic Terrain checks.
+Be creative with Checks(comibined checks, etc.) 
+
+based on Mech Performance, Money for the Management phase is collected.
+
+The Artstyle is pixelart, use old xcom games as inspiration.
+The World is a mixed "cartoony" worls, with magic exiting next to aliens.
